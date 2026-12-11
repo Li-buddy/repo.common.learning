@@ -3,3 +3,5 @@
 ################################################################################
 
 /.vs
+/examples/common.math/.vs
+/examples/common.math/out/build/x64-Debug
