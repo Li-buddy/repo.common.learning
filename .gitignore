@@ -12,3 +12,8 @@
 /examples/lesson1_repository-struture/common.math/.vs
 /examples/lesson1_repository-struture/common.math/out
 /examples/Lesson3_Static and shared libraries/common.math/build
+/examples/Lesson4_API and ABI/common.math/.vs
+/examples/Lesson4_API and ABI/common.math/build
+/examples/Lesson5_A reusable C++ repository template/common.math/.vs
+/examples/Lesson5_A reusable C++ repository template/common.math/build
+/examples/Lesson4_API and ABI/common.math/out
