@@ -5,3 +5,7 @@
 /.vs
 /examples/common.math/.vs
 /examples/common.math/out
+/examples/Lesson3_Static and shared libraries/common.math/.vs
+/examples/Lesson3_Static and shared libraries/common.math/out
+/examples/Lesson2_C++ compilation and linking/common.math/.vs
+/examples/Lesson2_C++ compilation and linking/common.math/out
