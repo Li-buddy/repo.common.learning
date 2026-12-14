@@ -6,8 +6,6 @@ project(common_math VERSION 1.0)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
-
-
 add_library(common_math STATIC private/src/add.cpp)
 
 # Specify the header search directory
