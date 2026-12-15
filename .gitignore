@@ -21,3 +21,6 @@
 /templates/cpp-library/build
 /examples/Lesson5_A reusable C++ repository template/common.math/out
 /templates/cpp-library/out
+/examples/Lesson6_How_CMake_build/common.math/.vs
+/examples/Lesson6_How_CMake_build/common.math/build
+/examples/Lesson6_How_CMake_build/common.math/out
