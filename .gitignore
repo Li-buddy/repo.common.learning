@@ -24,3 +24,6 @@
 /examples/Lesson6_How_CMake_build/common.math/.vs
 /examples/Lesson6_How_CMake_build/common.math/build
 /examples/Lesson6_How_CMake_build/common.math/out
+/examples/Lesson7_CMake targets and usage requirements/common.math/.vs
+/examples/Lesson7_CMake targets and usage requirements/common.math/build
+/examples/Lesson7_CMake targets and usage requirements/common.math/out
